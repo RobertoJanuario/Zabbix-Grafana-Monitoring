@@ -52,16 +52,12 @@ O dashboard do Grafana é organizado em quatro seções:
 ```
 Zabbix-Grafana-Monitoring/
 ├── README.md
-├── diagrams/
-│   └── architecture.png            # diagrama da arquitetura
-├── dashboard/
-│   ├── operation-center.png
-│   ├── resource-utilization.png
-│   └── network-health.png
-└── monitoring/
-    ├── ubuntu-host.png
-    ├── windows-host.png
-    └── router-icmp.png
+│── operation-center.png         # diagrama da arquitetura
+│── resource-utilization.png
+│── network-health.png
+│── host-availability.png
+│── historical-metrics.png
+
 ```
 
 ## Evidências
@@ -69,16 +65,11 @@ Zabbix-Grafana-Monitoring/
 ### Dashboard no Grafana
 Dashboard Operation Center com visão geral de disponibilidade, utilização de recursos e saúde da rede.
 
-![Operation Center](dashboard/operation-center.png)
-![Resource Utilization](dashboard/resource-utilization.png)
-![Network Health](dashboard/network-health.png)
-
-### Monitoramento no Zabbix
-Hosts cadastrados e métricas coletadas no Zabbix: servidor Ubuntu, máquina Windows e roteador via ICMP.
-
-![Ubuntu Host](monitoring/ubuntu-host.png)
-![Windows Host](monitoring/windows-host.png)
-![Router ICMP](monitoring/router-icmp.png)
+![Operation Center](operation-center.png)
+![Resource Utilization](resource-utilization.png)
+![Network Health](network-health.png)
+![Host Availability].(host-availability.png)
+![Historical Metrics].(historical-metrics.png).
 
 ## Como reproduzir
 
