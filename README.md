@@ -66,10 +66,13 @@ Zabbix-Grafana-Monitoring/
 Dashboard Operation Center com visão geral de disponibilidade, utilização de recursos e saúde da rede.
 
 ![Operation Center](operation-center.png)
-![Resource Utilization](resource-utilization.png)
-![Network Health](network-health.png)
-![Host Availability].(host-availability.png)
-![Historical Metrics].(historical-metrics.png).
+
+**Visualizações individuais:**
+
+- [Resource Utilization](resource-utilization.png)
+- [Network Health](network-health.png)
+- [Host Availability](host-availability.png)
+- [Historical Metrics](historical-metrics.png)
 
 ## Como reproduzir
 
